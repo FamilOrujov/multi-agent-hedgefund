@@ -831,9 +831,3 @@ print(f"Report saved: {pdf_path}")
 | `enable_consistency_check` | bool | True | Enable signal consistency checking |
 
 ---
-
-<div align="center">
-
-*Built with passion for AI agents and financial technology*
-
-</div>
